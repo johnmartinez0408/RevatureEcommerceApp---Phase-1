@@ -19,7 +19,7 @@ const ProductsList = ()=>{
     return (
         <div className="card" style={{width: "100%"}}>
             <div className="card-body">
-                <h2 className="card-title">Products</h2>
+                <h1 className="card-title">Products</h1>
                 <p className="card-text">Browse our full list of products</p>
                 <div className="row">
                 {
